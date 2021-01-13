@@ -10,7 +10,7 @@ The new mod form will look like this:
 <img width="340" alt="tutorial_newmod_1" src="https://user-images.githubusercontent.com/32032763/104422432-0fd7b580-557d-11eb-971c-a6838d13b3ba.png">
 <img width="340" alt="tutorial_newmod_2" src="https://user-images.githubusercontent.com/32032763/104422433-10704c00-557d-11eb-8186-d4485071192a.png">
 
-Click "Ok" and your mod will be add to the list, you can then proceed to other tutorials.
+Click "Add" and your mod will be add to the list, you can then proceed to other tutorials.
 
 ## Creating a mod manually
 You can also create a folder in your `Mods` folder, and create a mod.ini file into it. 
