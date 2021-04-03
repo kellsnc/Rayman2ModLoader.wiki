@@ -12,7 +12,7 @@ You can use the Rayman Control Panel to open and edit CNT files, there is no sta
 
 1. Create a folder with the same name as the archive you're replacing (including `.CNT`!)
 2. Create the same folder hierarchy of the image(s) you're replacing.
-3. Put the image either in the internal `.GF` format (faster) or in `.PNG` format.
+3. Put the image in `.GF` format.
 4. *Important: make sure the replaced texture as the same resolution, this limitation will be removed in a later version.*
 
 For example if you're replacing the main character's body you can put your image at:
