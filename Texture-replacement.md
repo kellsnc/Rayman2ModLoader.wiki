@@ -16,4 +16,4 @@ You can use the Rayman Control Panel to open and edit CNT files, there is no sta
 4. *Important: make sure the replaced texture as the same resolution, this limitation will be removed in a later version.*
 
 For example if you're replacing the main character's body you can put your image at:
-`Data\Textures.cnt\textures_personnages\habits\ray_rt_corp02.png`
+`Data\Textures.cnt\textures_personnages\habits\ray_rt_corp02.gf`
